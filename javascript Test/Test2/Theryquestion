@@ -1,0 +1,71 @@
+
+// Q1. Explain scope in JavaScript.
+
+Global Scope: Variables declared outside any function/block, accessible everywhere.
+
+Function Scope: Variables declared with var inside a function, accessible only inside that function.
+
+Block Scope: Variables declared with let and const inside {} accessible only within that block.
+
+
+
+//Q2. Difference between primitive and reference types in JS.
+
+Primitive: string, number, boolean, null, undefined, symbol, bigint → stored by value.
+
+Reference: objects, arrays, functions → stored by reference (memory address).
+
+
+//Q3. Explain event loop in JavaScript with a simple example.
+
+JavaScript is single-threaded, event loop manages asynchronous tasks.
+// Example: 
+console.log("A");
+setTimeout(() => console.log("B"), 0);
+console.log("C");
+// Output: A, C, B
+// Explanation: "A" and "C" are logged first, then "B" after
+// the event loop processes the callback queue.
+
+
+//Q4.Difference between null and undefined.
+
+undefined: variable declared but not assigned.
+
+null: intentional empty value.
+// Example:
+let a; // undefined
+let b = null; // null
+
+
+//Q5.Difference between localStorage, sessionStorage, and cookies.
+
+localStorage: Stores data permanently (until manually cleared).
+
+sessionStorage: Stores data only for current session/tab.
+
+cookies: Small data stored with expiry date, sent with each HTTP request.
+
+
+// Q6. Difference between mutable and immutable objects in JS.
+
+Mutable: Objects & arrays can be changed after creation.
+
+Immutable: Primitive values (string, number, boolean, etc.) cannot be changed, only reassigned.
+
+
+// Q7. What is the difference between == and === in JavaScript? (2 Marks)
+
+== checks for equality after type conversion (loose equality).
+
+=== checks for both value and type (strict equality).
+
+
+// Q8. Explain what is meant by "hoisting" in JavaScript. Give one small example. (3 Marks)
+
+Hoisting means variable and function declarations are moved to the top of their scope during compilation.
+
+Example:
+
+console.log(x); // undefined
+var x = 5;

@@ -1,0 +1,49 @@
+
+<!-- /Q1. Difference between let, var, and const -->
+Feature                         	var 	                     let	                                 const
+Scope	                      Function-scoped	               Block-scoped	                       Block-scoped
+Hoisting	    Hoisted (initialized with undefined)	      Hoisted but not initialized	     Hoisted but not initialized
+Reassignment			         ✅ Allowed                  ✅ Allowed                           ❌ Not allowed
+Redeclaration	                  ✅ Allowed                  ❌ Not allowed	                     ❌ Not allowed
+Best Use	                      Legacy code   	          Variables that may change          Variables that must not change     
+
+
+   <!-- Q2. Shallow Copy vs Deep Copy -->
+
+Shallow Copy → Copies only the first level of the object. Nested objects/arrays are still references.
+
+Deep Copy → Creates a completely independent copy, including nested objects.
+
+
+<!-- Q3. What is Hoisting in JavaScript? -->
+
+Hoisting = JavaScript moves declarations to the top of scope before execution.
+
+var variables are hoisted with default = undefined.
+
+let and const are hoisted but remain in temporal dead zone (TDZ) until initialized.
+
+Functions are hoisted completely.
+
+
+
+<!-- Q4. What are Arrow Functions? How are they different? -->
+
+Arrow function = shorter syntax for writing functions.
+
+<!-- Differences from normal functions: -->
+
+this binding → Arrow functions don’t have their own this, they use the surrounding lexical scope.
+
+Cannot be used as constructors (new).
+
+No arguments object (but can use rest ...args).
+
+
+<!-- Q5. Difference between null, undefined, and NaN -->
+
+undefined → Variable declared but not assigned a value.
+
+null → Assigned by programmer to mean “no value / empty”.
+
+NaN → Not-a-Number (invalid math result).
